@@ -5062,13 +5062,18 @@ f) What is the minimum code coverage needed to deploy Apex to production? Is tha
 
 
 
+<img width="1366" height="768" alt="Screenshot from 2026-11-15 18-35-54" src="https://github.com/user-attachments/assets/589f8fed-1157-4e10-a5e0-1daf6acdd7b6" />
+
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-15 18-39-05" src="https://github.com/user-attachments/assets/4e21b769-613f-49d3-8ef2-9f5e2bd0c565" />
 
 
 
+<img width="1366" height="768" alt="Screenshot from 2026-11-15 18-38-35" src="https://github.com/user-attachments/assets/eb89ef6e-3bf4-43d5-881c-f743fef0b629" />
 
 
 
-
+<img width="1366" height="768" alt="Screenshot from 2026-11-15 18-41-25" src="https://github.com/user-attachments/assets/e27e3d01-fc4e-43b9-b736-9edfbf40a155" />
 
 
 
