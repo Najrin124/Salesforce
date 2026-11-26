@@ -88,3 +88,55 @@
 <img width="1366" height="768" alt="Screenshot from 2026-11-26 15-40-42" src="https://github.com/user-attachments/assets/886819e0-b382-4bab-9c24-49b8fd3c2cc1" />
 
 
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-42-32" src="https://github.com/user-attachments/assets/23e6999a-a7fa-4dfc-93b3-d94ec294a743" />
+
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-44-10" src="https://github.com/user-attachments/assets/ba86a1fb-3196-41b0-abac-5b51d0bd8eba" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-45-22" src="https://github.com/user-attachments/assets/2c9c73f1-c870-4253-9888-cbcfb1001179" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-45-57" src="https://github.com/user-attachments/assets/b80e7dfa-b04d-4883-9279-c3306adf953d" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-47-20" src="https://github.com/user-attachments/assets/f5c211e8-235b-4199-9a8e-6be123453fc8" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-50-04" src="https://github.com/user-attachments/assets/cef44809-fc8d-43a8-bcd2-98e92be054f5" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-51-07" src="https://github.com/user-attachments/assets/19e81d0e-91e5-4cc9-8c21-b3af1eae8d5d" />
+
+
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-51-52" src="https://github.com/user-attachments/assets/70e201b7-e9ee-4a50-8503-13b9f4e3bb80" />
+
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-52-12" src="https://github.com/user-attachments/assets/c3afdd89-fd9e-4ff3-a287-1596865ee6b0" />
+
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-53-19" src="https://github.com/user-attachments/assets/2b63d47e-5dd3-478f-b55f-71eb07ec5a38" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-54-37" src="https://github.com/user-attachments/assets/2dde9203-681d-46cf-b532-904a8f46b6b8" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-55-05" src="https://github.com/user-attachments/assets/42e9a573-23e3-47b0-bf68-44faa9e90aa0" />
+
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-55-35" src="https://github.com/user-attachments/assets/cd8a76ab-a837-4f04-a3ab-5f4d67b72253" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-56-03" src="https://github.com/user-attachments/assets/79fdc467-6217-4e26-83ed-b0866cddd8d8" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-57-45" src="https://github.com/user-attachments/assets/7de6cdf4-bb43-414e-aa05-c5cbe632fbc6" />
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-58-11" src="https://github.com/user-attachments/assets/723ff8ad-b2a7-4aa4-a8b7-1ba68d1556f0" />
+
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-58-42" src="https://github.com/user-attachments/assets/d6826aaa-c686-4c41-a6d8-90f1c416f236" />
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-59-15" src="https://github.com/user-attachments/assets/ddef0ec7-d8db-4fbb-8226-a06bfab48f88" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 15-59-41" src="https://github.com/user-attachments/assets/f704d9c2-bf26-4ae0-b03c-c5738961ded0" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 16-00-43" src="https://github.com/user-attachments/assets/2d4a46a6-a691-4d4d-9149-3ac871f14447" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-26 16-01-18" src="https://github.com/user-attachments/assets/729923b3-178b-46d7-a53b-78ed463f6cfc" />
+
+
+
+
+
+
