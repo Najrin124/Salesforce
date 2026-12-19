@@ -179,6 +179,15 @@
 <img width="1920" height="1080" alt="Screenshot 2026-12-19 153528" src="https://github.com/user-attachments/assets/096181da-9abd-4c3d-a693-3234f8dcac4b" />
 
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 153712" src="https://github.com/user-attachments/assets/d7c286d7-2fbd-4cbb-95c3-d41977683cd8" />
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 154049" src="https://github.com/user-attachments/assets/da801ea7-5d38-46cf-9004-b187404ccb44" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 154324" src="https://github.com/user-attachments/assets/7bd60f55-665f-4312-8498-5669691f6052" />
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 154507" src="https://github.com/user-attachments/assets/c3fcdd05-fc58-4fa9-8ce1-e056ac193940" />
 
 
 
