@@ -136,6 +136,7 @@
 <img width="1366" height="768" alt="Screenshot from 2026-11-26 16-01-18" src="https://github.com/user-attachments/assets/729923b3-178b-46d7-a53b-78ed463f6cfc" />
 
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b6ab7cd3-e3f3-49d8-9bb3-60603f0cd632" />
 
 
 
