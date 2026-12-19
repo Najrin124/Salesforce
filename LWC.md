@@ -190,7 +190,22 @@
 <img width="1920" height="1080" alt="Screenshot 2026-12-19 154507" src="https://github.com/user-attachments/assets/c3fcdd05-fc58-4fa9-8ce1-e056ac193940" />
 
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 201925" src="https://github.com/user-attachments/assets/0141bc70-1e42-4b48-9ea7-03583dedc5df" />
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 203156" src="https://github.com/user-attachments/assets/73bc1d1b-5662-4d4a-9204-255bde504ae6" />
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 203544" src="https://github.com/user-attachments/assets/04f9e2fd-63ff-487f-aab9-def586b082d3" />
+
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 204032" src="https://github.com/user-attachments/assets/e9c8c6da-bf5b-4738-82c4-782758161f94" />
+
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 204412" src="https://github.com/user-attachments/assets/a8ec48df-fd2b-4748-86d7-5a2849f30d91" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 205606" src="https://github.com/user-attachments/assets/944bd193-93fb-4f95-b0ea-85a17acfbdd4" />
 
 
 
