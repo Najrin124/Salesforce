@@ -168,7 +168,19 @@
 <img width="1920" height="1080" alt="Screenshot 2026-12-19 152157" src="https://github.com/user-attachments/assets/c8568bf6-0d74-4c16-bdef-27a4016f4850" />
 
 
-![Uploading Screenshot 2026-12-19 152430.png…]()
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 152700" src="https://github.com/user-attachments/assets/86ded300-9461-4a3a-840d-1603828bdd0d" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 152850" src="https://github.com/user-attachments/assets/221e457c-724f-4bb0-a3c3-b2b9491b0108" />
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 153508" src="https://github.com/user-attachments/assets/7beafb21-2575-4d75-b7b8-315f03975ef6" />
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 153528" src="https://github.com/user-attachments/assets/096181da-9abd-4c3d-a693-3234f8dcac4b" />
+
+
+
+
 
 
 
