@@ -162,8 +162,10 @@
 
 
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 152124" src="https://github.com/user-attachments/assets/b60c3728-0da4-493d-9cc2-ecdc8cdd566b" />
 
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 152157" src="https://github.com/user-attachments/assets/c8568bf6-0d74-4c16-bdef-27a4016f4850" />
 
 
 
