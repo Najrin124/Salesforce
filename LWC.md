@@ -207,5 +207,6 @@
 
 <img width="1920" height="1080" alt="Screenshot 2026-12-19 205606" src="https://github.com/user-attachments/assets/944bd193-93fb-4f95-b0ea-85a17acfbdd4" />
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-22 180817" src="https://github.com/user-attachments/assets/4408219b-04db-49e3-8c13-f2efad8649cd" />
 
 
