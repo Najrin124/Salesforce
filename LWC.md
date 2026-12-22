@@ -213,6 +213,7 @@
 <img width="1920" height="1080" alt="Screenshot 2026-12-22 182614" src="https://github.com/user-attachments/assets/597f7123-3b5b-41ff-8f76-ad070b939dac" />
 
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-22 183223" src="https://github.com/user-attachments/assets/d11a73bd-1441-49dd-bbb0-1770e14ba83b" />
 
 
 <img width="1920" height="1080" alt="Screenshot 2026-12-22 183700" src="https://github.com/user-attachments/assets/577e244d-08d1-490e-914c-2aa5f3ec8ea1" />
